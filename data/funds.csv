@@ -1,0 +1,41 @@
+fund_id,fund_name,category,risk_grade,amc,expense_ratio,aum_crores,inception_year
+FND001,HDFC Top 100 Fund,Large Cap,Moderate,HDFC AMC,0.97,6540.89,2011
+FND002,ICICI Bluechip Fund,Large Cap,Moderate,ICICI Prudential AMC,2.38,25011.26,2013
+FND003,SBI Large Cap Fund,Large Cap,Moderate,SBI Funds Management,1.84,2202.23,2012
+FND004,Axis Flexi Cap Fund,Flexi Cap,Moderate,Axis AMC,1.52,45511.36,2016
+FND005,Kotak Standard Multicap Fund,Flexi Cap,Moderate,Kotak Mahindra AMC,0.43,13309.61,2006
+FND006,Mirae Asset Large Cap Fund,Large Cap,Moderate,Mirae Asset AMC,0.43,33294.85,2005
+FND007,Parag Parikh Flexi Cap Fund,Large Cap,Moderate,PPFAS AMC,0.19,15929.7,2011
+FND008,UTI Nifty Index Fund,Index,Low,UTI AMC,2.17,26243.37,2011
+FND009,Nippon India Growth Fund,Large Cap,Moderate,Nippon India AMC,1.52,27562.16,2018
+FND010,DSP Midcap Fund,Mid Cap,High,DSP Investment Managers,1.78,9650.3,2012
+FND011,HDFC Mid-Cap Opportunities Fund,Mid Cap,High,HDFC AMC,0.1,48494.44,2009
+FND012,Kotak Emerging Equity Fund,Mid Cap,High,Kotak Mahindra AMC,2.43,38869.07,2007
+FND013,Axis Midcap Fund,Mid Cap,High,Axis AMC,2.09,47005.2,2016
+FND014,SBI Magnum Midcap Fund,Mid Cap,High,SBI Funds Management,0.57,44793.95,2012
+FND015,L&T Midcap Fund,Mid Cap,High,L&T Investment Management,0.5,30096.05,2010
+FND016,SBI Small Cap Fund,Small Cap,High,SBI Funds Management,0.5,46132.77,2015
+FND017,Nippon India Small Cap Fund,Small Cap,High,Nippon India AMC,0.8,4880.38,2007
+FND018,Axis Small Cap Fund,Small Cap,High,Axis AMC,1.34,10201.15,2005
+FND019,Kotak Small Cap Fund,Small Cap,High,Kotak Mahindra AMC,1.11,2738.75,2007
+FND020,HDFC Small Cap Fund,Small Cap,High,HDFC AMC,0.76,16603.85,2009
+FND021,ICICI Prudential Value Discovery Fund,Value,Moderate,ICICI Prudential AMC,1.55,19739.53,2019
+FND022,Tata Digital India Fund,Sectoral - Technology,High,Tata AMC,0.39,13931.78,2018
+FND023,ICICI Technology Fund,Sectoral - Technology,High,ICICI Prudential AMC,0.77,41522.51,2007
+FND024,SBI Healthcare Fund,Sectoral - Healthcare,High,SBI Funds Management,0.95,18159.29,2005
+FND025,Nippon India Pharma Fund,Sectoral - Healthcare,High,Nippon India AMC,1.17,14406.26,2009
+FND026,HDFC Banking & PSU Fund,Sectoral - Banking,High,HDFC AMC,1.97,27363.46,2014
+FND027,ICICI Banking Fund,Sectoral - Banking,High,ICICI Prudential AMC,0.54,7475.75,2011
+FND028,Aditya Birla Sun Life Corporate Bond Fund,Debt - Corporate Bond,Low,Aditya Birla Sun Life AMC,1.31,40208.75,2019
+FND029,HDFC Corporate Bond Fund,Debt - Corporate Bond,Low,HDFC AMC,1.5,4190.26,2018
+FND030,ICICI All Seasons Bond Fund,Debt - Dynamic Bond,Low,ICICI Prudential AMC,0.16,49350.9,2011
+FND031,Kotak Bond Fund,Debt - Dynamic Bond,Low,Kotak Mahindra AMC,1.54,38726.12,2015
+FND032,SBI Debt Fund,Debt - Liquid,Low,SBI Funds Management,0.47,10336.43,2013
+FND033,Axis Liquid Fund,Debt - Liquid,Low,Axis AMC,0.21,773.34,2019
+FND034,HDFC Liquid Fund,Debt - Liquid,Low,HDFC AMC,2.37,40865.34,2019
+FND035,SBI Liquid Fund,Debt - Liquid,Low,SBI Funds Management,2.42,35489.44,2014
+FND036,ICICI Liquid Fund,Hybrid - Balanced,Moderate,ICICI Prudential AMC,2.03,36585.85,2014
+FND037,Mirae Asset Hybrid Equity Fund,Hybrid - Balanced,Moderate,Mirae Asset AMC,0.8,38677.88,2016
+FND038,HDFC Balanced Advantage Fund,Hybrid - Balanced,Moderate,HDFC AMC,0.29,4165.21,2017
+FND039,ICICI Balanced Advantage Fund,Hybrid - Balanced,Moderate,ICICI Prudential AMC,1.73,18244.05,2007
+FND040,SBI Equity Hybrid Fund,Hybrid - Balanced,Moderate,SBI Funds Management,1.13,6235.52,2019
